@@ -1,34 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subodh Pushkar — ML Platform Engineer</title>
+    <meta name="description" content="Subodh Pushkar is a machine learning platform engineer in Tokyo, working on LLMOps, generative retrieval, and ML infrastructure at Mercari.">
+    <link rel="canonical" href="https://subodh101.github.io/">
+    <meta property="og:title" content="Subodh Pushkar — ML Platform Engineer">
+    <meta property="og:description" content="LLMOps, generative retrieval, and ML infrastructure at Mercari. Based in Tokyo.">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://subodh101.github.io/">
+    <meta property="og:image" content="https://subodh101.github.io/images/portrait.jpg">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1916'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-size='16' fill='%23f3f0e8'%3ESP%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <title>Welcome to Subodh101</title>
-    <p align="center">
-        <img src="images/pic.png" width="500">
-    </p>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            background-color: #f8f9fa;
-        }
-
-        h1 {
-            color: #333;
-        }
-    </style>
 </head>
-
 <body>
-    <h1>Welcome</h1>
-</body>
+    <header class="top">
+        <a class="mark" href="#top">Subodh Pushkar</a>
+        <nav aria-label="Page">
+            <a href="#work">Work</a>
+            <a href="#projects">Projects</a>
+            <a href="#background">Background</a>
+        </nav>
+    </header>
 
+    <main id="top">
+        <section class="hero">
+            <img src="images/portrait.jpg" width="720" height="720" alt="Subodh Pushkar">
+            <div>
+                <p class="kicker">Tokyo · Mercari</p>
+                <h1>Machine learning platform engineer.</h1>
+                <p class="lede">I build the systems that train, serve, and watch models in production. Since 2018 that has been at Mercari, from a single model to the platform other teams train on. The current work is LLMOps for generative retrieval in search and recommendation, as part of the GENIAC project.</p>
+                <p class="open">Open to new opportunities.</p>
+                <ul class="links">
+                    <li><a href="https://github.com/subodh101" rel="me noopener">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/subodh101" rel="me noopener">LinkedIn</a></li>
+                    <li><a href="https://www.instagram.com/subodh101" rel="me noopener">Instagram</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="work" class="section">
+            <div class="section-head">
+                <h2>Work</h2>
+                <p>Mercari · Tokyo · 2018 — Present</p>
+            </div>
+
+            <ol class="roles">
+                <li>
+                    <p class="when"><time datetime="2026-06">Jun 2026</time> — Present</p>
+                    <div>
+                        <h3>LLMOps, Generative Retrieval</h3>
+                        <p>Leading LLMOps for a generative retrieval system that applies large language models to search and recommendation.</p>
+                    </div>
+                </li>
+                <li>
+                    <p class="when"><time datetime="2024-07">Jul 2024</time> — Jun 2026</p>
+                    <div>
+                        <h3>ML Monitoring and Observability</h3>
+                        <ul>
+                            <li>Designed MonitorX, a shared monitoring platform on Evidently AI, so teams can see data drift and model health in one place.</li>
+                            <li>Added a log exporter for Triton Inference Server across real-time and batch pipelines, which made online monitoring possible.</li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <p class="when"><time datetime="2022-07">Jul 2022</time> — Jun 2024</p>
+                    <div>
+                        <h3>ML Infrastructure</h3>
+                        <ul>
+                            <li>Upgraded Kubeflow from 1.5 to 1.7 for multi-tenancy, pipeline caching, and data lifecycle management, cutting long-term storage cost by $65K a year.</li>
+                            <li>Moved pipeline databases to Cloud SQL and contributed deployment improvements back to Kubeflow.</li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <p class="when"><time datetime="2020-01">Jan 2020</time> — Jun 2022</p>
+                    <div>
+                        <h3>ML Service Deployment</h3>
+                        <ul>
+                            <li>Moved Shipping and Price Suggestions onto GCP. Autoscaling and dynamic load balancing improved inference performance by 30%.</li>
+                            <li>Rolled out RBAC pipelines so teams could get cluster access without loosening the boundary around the platform.</li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <p class="when"><time datetime="2018-10">Oct 2018</time> — Dec 2019</p>
+                    <div>
+                        <h3>Machine Learning Engineer</h3>
+                        <ul>
+                            <li>Trained a gun-detection model to 99.83% accuracy and served it on Kubernetes.</li>
+                            <li>Shipped New Buyer 8-day coupon models and cut 35 minutes off the daily pipeline.</li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-head">
+                <h2>Projects</h2>
+                <p>Public work on GitHub</p>
+            </div>
+            <ul class="projects">
+                <li>
+                    <div>
+                        <h3><a href="https://github.com/subodh101/bet-optimizer">bet-optimizer</a></h3>
+                        <p>A Python package that sizes a bet from the Kelly criterion and expected value.</p>
+                    </div>
+                    <p class="tag">Python</p>
+                </li>
+                <li>
+                    <div>
+                        <h3><a href="https://github.com/subodh101/transferwisely">transferwisely</a></h3>
+                        <p>A batch job on the Wise API that watches the exchange rate and books a transfer when it improves.</p>
+                    </div>
+                    <p class="tag">Python</p>
+                </li>
+                <li>
+                    <div>
+                        <h3><a href="https://github.com/subodh101/python-project-template">python-project-template</a></h3>
+                        <p>A small project skeleton for starting a Python repo without the usual setup.</p>
+                    </div>
+                    <p class="tag">Python</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="background" class="section">
+            <div class="section-head">
+                <h2>Background</h2>
+            </div>
+            <div class="facts">
+                <div>
+                    <h3>Education</h3>
+                    <p>B.Tech, Mathematics and Computer Science</p>
+                    <p class="quiet">Indian Institute of Technology, Delhi · 2014 — 2018</p>
+                </div>
+                <div>
+                    <h3>Certifications</h3>
+                    <p>Neural Networks and Deep Learning</p>
+                    <p>Improving Deep Neural Networks</p>
+                    <p class="quiet">Coursera · 2019</p>
+                </div>
+                <div>
+                    <h3>Focus</h3>
+                    <p>Python, Kubernetes, Kubeflow, GCP, Triton Inference Server, observability, CI/CD, and LLMOps.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Subodh Pushkar · Tokyo</p>
+        <ul class="links">
+            <li><a href="https://github.com/subodh101">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/subodh101">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/subodh101">Instagram</a></li>
+        </ul>
+    </footer>
+</body>
 </html>
